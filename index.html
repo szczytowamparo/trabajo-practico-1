@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amparo Szczytow</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/estudiante02.jpeg" alt="Alan Alvarez" class="foto-perfil" />
+      <h1>Amparo Szczytow</h1>
+      
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+          Soy Amparo Szczytow y nací en 2008. Desde chica fui muy inquieta, así que a los cinco años empecé acrobacia aérea; probé telas, aro, trapecio y palo chino, aunque la tela sigue siendo el aparato que mejor me sale. También formé parte de las Guías durante once años en la comunidad Nuestra Señora del Carmen. Aunque hoy ya no participo, llevo conmigo la frase <em>"una vez guía, siempre guía"</em>, que voy a guardar siempre en mi corazón.
+        </p>
+        <p>
+          Como me gusta mucho la matemática, mi próximo paso es estudiar una ingeniería. Mi meta es recibirme, trabajar para construir un buen futuro y viajar por todo el mundo. Me encanta el frío y conocer lugares nuevos, así que uno de mis grandes sueños pendientes es viajar a Ushuaia o Suiza —e incluso algún día vivir allá—.
+        </p>
+      </div>
+      <img src="recursos/fotos/foto_telas.jpeg" alt="en clase" class="imagen-lateral" />
+    </section>
+
+
+    <section class="intereses">
+      <h2>Música que hoy escucho</h2>
+      <ul>
+        <li><a href="https://www.google.com/search?q=YSY+A" target="_blank" rel="ysya">YSY A</a></li>
+        <li><a href="https://www.google.com/search?q=Bad+Bunny" target="_blank" rel="badbunny">Bad Bunny</a></li>
+        <li><a href="https://www.google.com/search?q=Tan+Bionica" target="_blank" rel="tanbionica">Tan bionica</a></li>
+        <li><a href="https://www.google.com/search?q=Anuel+AA" target="_blank" rel="anuelaa">Anuel AA</a></li>
+      </ul>
+    </section>
+    <section class="intereses">
+      <h2>Mis peliculas y series que he mirado</h2>
+      <ul>
+        <li><a href="https://www.google.com/search?q=Los+juegos+del+hambre" target="_blank" rel="losjuegosdelhambre">Los juegos del hambre</a></li>
+        <li><a href="https://www.google.com/search?q=Black+Mirror" target="_blank" rel="blackmirror">Black mirror</a></li>
+        <li><a href="https://www.google.com/search?q=Stranger+Things" target="_blank" rel="strangerthings">Stranger things</a></li>
+        <li><a href="https://www.google.com/search?q=Modern+Family" target="_blank" rel="modernfamily">Modern family</a></li>
+      </ul>
+    </section>
+
+
+    <section class="podcast">
+      <h2>Les cuento una anecdota..</h2>
+      <audio controls>
+        <source src="recursos/audios/anecdota_curso.ogg" type="audio/mpeg" />
+        Tu navegador no soporta el audio.
+      </audio>
+    </section>
+
+<!-- Sección de Pestañas (Tabs) -->
+<section class="trayectoria-tabs">
+  <div class="tab-buttons">
+    <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'cicloBasico')">Ciclo Basico</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'cicloSuperior')">Ciclo Superior</button>
+  </div>
+
+  <!-- Contenido Jardín -->
+  <div id="jardin" class="tab-content active">
+    <h3>Etapa: Jardín</h3>
+    <p>En mi familia se dice que yo fui toda la vida a la escuela porque empecé yendo al maternal a los tres años, por lo que cuando arranque el jardin ya hablaba un monton, sabia leer y hacer amigos en todos lados</p>
+    <!-- Ejemplo para galería de fotos -->
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/foto_jardin.jpeg" alt="Foto Jardín">
+    </div>
+  </div>
+
+  <!-- Contenido Primaria -->
+  <div id="primaria" class="tab-content">
+    <h3>Etapa: Primaria</h3>
+    <p>En la primaria comparti muchas amistades que hoy en dia sigo conservando. En esa foto ese dia habia hecho el juramento a la bandera</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/foto_primaria.jpeg" alt="Foto Primaria">
+    </div>
+  </div>
+
+  <!-- Contenido Secundaria --><!--ciclo basico-->
+  <div id="cicloBasico" class="tab-content">
+    <h3>Etapa: Ciclo Basico</h3>
+    <p>En ciclo mi curso cambio un monton porque hubo mucha gente que se iba, pero de todo el grupo siempre fui muy amiga de sofi y jime, dos de mis actuales mejores amistades que poria haber hecho.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/foto_ciclo_basico.jpeg" alt="Foto Secundaria">
+    </div>
+  </div>
+
+  <!-- Contenido Secundaria --><!--ciclo superior-->
+  <div id="cicloSuperior" class="tab-content">
+    <h3>Etapa: Ciclo Superior</h3>
+    <p>Si bien nos empezamos a llevar mas este año, tengo bastantes buenos momentos compartidos con mis amigos y voy a extrañar compartir todos los dias con ellos.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/foto_ciclo_superior.jpeg" alt="Foto Secundaria">
+    </div>
+  </div>
+</section>
+
+
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Respondiendo.. </h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿Qué aprendiste este año?</button>
+        <div class="acordeon-contenido">
+          <p>Este año aprendí a organizarme mejor, a sostener el ritmo en las materias difíciles y a valorar mucho más el trabajo en equipo.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué consejo le darías a los que vienen?</button>
+        <div class="acordeon-contenido">
+          <p>Que no se queden con dudas, que se apoyen en sus compañeros y que disfruten el proceso sin estresarse.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué vas a extrañar más?</button>
+        <div class="acordeon-contenido">
+          <p>Las charlas de todos los días, las risas entre las explicaciones y esa complicidad compartida entre los recreos hablando de cualquier cosa.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Como nos vemos en 2036(10) años?</button>
+        <div class="acordeon-contenido">
+          <p>Me veo recibida, trabajando de lo que mas me gusta siendo feliz y progresando y aprendiendo.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Estas satisfecho con la escuela?¿Conseguiste lo que querias?</button>
+        <div class="acordeon-contenido">
+          <p>Me llevo una gran experiencia y mucho crecimiento personal; más allá de todo, valoro el recorrido hecho y las personas que conocí en el camino.</p>
+        </div>
+      </div>
+    </section>
+
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
